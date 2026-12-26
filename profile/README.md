@@ -2,9 +2,9 @@
 
 Chào mừng bạn đến với khóa học lập trình và vận hành Vệ tinh nhỏ chuẩn CubeSat 1U. Khóa học được thiết kế theo triết lý thực hành kết hợp tư duy Kỹ thuật Hệ thống Không gian (Space Systems Engineering), dẫn dắt học viên đi từ các nguyên lý vi điều khiển cơ bản đến một hệ thống vệ tinh hoàn chỉnh chạy Hệ điều hành thời gian thực trên quỹ đạo.
 
-**Cấu trúc bài học chuẩn mực:** Trước khi thực hành với bất kỳ linh kiện nào, giáo trình luôn cung cấp tài liệu kỹ thuật (Doc) chuyên sâu trình bày rõ **Nguyên lý hoạt động phần cứng** và **Phương pháp lập trình** cho linh kiện đó. Đặc biệt, sau mỗi phần Doc hoặc sau mỗi bài Thực hành, hệ thống luôn tích hợp phần **Câu hỏi kiểm tra / củng cố kiến thức** (Quiz) chuyên biệt:
-- **Sau phần Doc:** Kiểm tra hiểu biết chuyên sâu về kiến trúc phần cứng, nguyên lý hoạt động và các chuẩn giao tiếp.
-- **Sau phần Thực hành:** Kiểm tra chi tiết về khối chức năng code, giải thuật xử lý dữ liệu, cấu hình thanh ghi và kỹ năng gỡ lỗi hệ thống.
+**Cấu trúc bài học:** Mỗi Lab kết hợp tài liệu kiến thức, bài thực hành và câu hỏi củng cố. Với bài cần đấu nối linh kiện hoặc lắp ráp, hãy xem hướng dẫn lắp ráp trước khi thực hành.
+
+📚 [Tài liệu các Lab](https://github.com/PTITCube/PTITCube-Docs)
 
 ---
 
@@ -12,9 +12,9 @@ Chào mừng bạn đến với khóa học lập trình và vận hành Vệ ti
 **🎯 Mục tiêu:** Nắm vững lịch sử, tiêu chuẩn kích thước CubeSat 1U, ống phóng P-POD, môi trường vật lý quỹ đạo LEO và nguyên lý 6 phân hệ cốt lõi.
 
 - 🎥 **Video 0.1:** Tổng quan Vệ tinh Nhỏ CubeSat & Các Phân hệ Không gian
-- 📖 **Doc 0.1:** Tiêu chuẩn CubeSat 1U, Ống phóng P-POD & Môi trường Quỹ đạo LEO
+- 📖 **Doc 0.1:** Lịch sử CubeSat, tiêu chuẩn và môi trường quỹ đạo thấp
 - ❓ **Câu hỏi kiểm tra Doc 0.1:** Trắc nghiệm lịch sử CubeSat, tiêu chuẩn 1U, cơ chế P-POD và các hiện tượng vật lý LEO (thoát khí, hàn nguội, SEU/SEL/TID, chu kỳ nhiệt).
-- 📖 **Doc 0.2:** Kiến trúc Hệ thống & Vai trò 6 Phân hệ Cốt lõi trên CubeSat 1U
+- 📖 **Doc 0.2:** Kiến trúc CubeSat 1U và sáu phân hệ
 - ❓ **Câu hỏi kiểm tra Doc 0.2:** Trắc nghiệm chức năng cốt lõi, luồng dữ liệu viễn trắc/viễn lệnh và cơ chế phối hợp giữa 6 phân hệ.
 - 🎥 **Video 0.2:** Mô hình 3D Vệ tinh CubeSat Thời gian thực trên WebGL
 - 💻 **Thực hành:** Khám phá Mô hình 3D & Thông số Kỹ thuật các Phân hệ
@@ -26,40 +26,39 @@ Chào mừng bạn đến với khóa học lập trình và vận hành Vệ ti
 ## Lab 1: Máy tính trên Bo mạch (OBC) & Môi trường Lập trình Nhúng
 **🎯 Mục tiêu:** Làm chủ vi điều khiển ESP32-WROOM-32, môi trường Web IDE đám mây, nạp firmware qua Web Serial API, làm chủ nguyên lý và lập trình từng linh kiện ngoại vi cơ bản (LED, Nút nhấn, LED 7 đoạn 74HC595, UART, WiFi/Web Server).
 
+> **Trước khi thực hành:** xem [Doc 1.7 - Hướng dẫn lắp ráp bo thí nghiệm](https://github.com/PTITCube/PTITCube-Docs/blob/main/Lab1_Doc1.7.md).
+
 - 🎥 **Video 1.1:** Tổng quan Phân hệ Xử lý Trung tâm (OBC) & Vi điều khiển ESP32
 - 📖 **Doc 1.1:** Kiến trúc Phần cứng ESP32-WROOM-32, Strapping Pins & Bản đồ Bộ nhớ
 - ❓ **Câu hỏi kiểm tra Doc 1.1:** Trắc nghiệm kiến trúc lõi kép Xtensa LX6, bộ nhớ SRAM/Flash, các chân Strapping Pins nguy hiểm và quy hoạch GPIO.
 - 🎥 **Video 1.2:** Biên dịch Cloud & Nạp Firmware qua Web Serial API
 - 📖 **Doc 1.2:** Môi trường Web IDE & Giao thức Nạp Firmware qua Web Serial API
 - ❓ **Câu hỏi kiểm tra Doc 1.2:** Trắc nghiệm quy trình biên dịch Cloud Server, cơ chế bắt tay Web Serial API và cấu hình tốc độ nạp.
-- 📖 **Doc 1.3:** Nguyên lý Điều khiển GPIO & Điều chế Độ rộng Xung LEDC PWM
-- ❓ **Câu hỏi kiểm tra Doc 1.3:** Trắc nghiệm mạch ngõ ra Push-Pull, tính toán điện trở hạn dòng, cấu hình kênh LEDC và chu kỳ xung PWM.
+- 📖 **Doc 1.3:** IC 74HC595 và LED 7 đoạn
+- ❓ **Câu hỏi kiểm tra Doc 1.3:** Cấu tạo thanh ghi dịch/chốt, tín hiệu điều khiển và mã hiển thị LED 7 đoạn.
 - 💻 **Thực hành Component LED:**
   - `Lab1-01_Blink_LED`: Nhấp nháy LED Heartbeat giám sát chu trình sống của bo mạch.
   - `Lab1-02_Control_Multiple_LEDs`: Điều khiển chuỗi LED tuần tự bằng mảng và vòng lặp.
   - `Lab1-03_PWM_LED`: Điều chế xung PWM tạo hiệu ứng đèn thở (Breathing LED).
 - ❓ **Câu hỏi kiểm tra Thực hành LED:** Trắc nghiệm cấu hình `pinMode()`, `digitalWrite()`, các hàm LEDC PWM (`ledcSetup()`, `ledcAttachPin()`, `ledcWrite()`) và giải thuật Duty Cycle.
-- 📖 **Doc 1.4:** Nút nhấn Cơ học, Điện trở Pull-up & Giải thuật Lọc Rung Tiếp điểm (Debounce)
-- ❓ **Câu hỏi kiểm tra Doc 1.4:** Trắc nghiệm trạng thái Floating, điện trở kéo lên nội tâm (`INPUT_PULLUP`) và hiện tượng nảy tiếp điểm cơ khí.
+- 📖 **Doc 1.4:** Giao tiếp UART
+- ❓ **Câu hỏi kiểm tra Doc 1.4:** Khung truyền UART, tốc độ baud và các cổng UART trên ESP32.
 - 💻 **Thực hành Component Nút Nhấn:**
   - `Lab1-04_Button`: Đọc trạng thái mức logic của nút nhấn.
   - `Lab1-05_LED_Button`: Đảo trạng thái đèn LED bằng nút nhấn kết hợp chống rung.
 - ❓ **Câu hỏi kiểm tra Thực hành Nút Nhấn:** Trắc nghiệm phân tích hàm `digitalRead()`, biến trạng thái chốt (Toggle) và giải thuật lọc chống rung phần mềm.
-- 📖 **Doc 1.5:** IC Dịch Bit Chốt 74HC595 & Lập trình Điều khiển LED 7 Đoạn
-- ❓ **Câu hỏi kiểm tra Doc 1.5:** Trắc nghiệm cấu tạo thanh ghi dịch/chốt 8-bit, giản đồ xung nhịp (DS, SH_CP, ST_CP) và bảng mã giải mã LED 7 đoạn.
+- 📖 **Doc 1.5:** Wi-Fi, máy chủ HTTP và SoftAP
+- ❓ **Câu hỏi kiểm tra Doc 1.5:** Chế độ Wi-Fi, cấu hình điểm truy cập và xử lý yêu cầu HTTP.
 - 💻 **Thực hành Component 74HC595 & LED 7 Đoạn:**
   - `Lab1-06_7_Segment_LED`: Dịch 8-bit qua IC 74HC595 hiển thị số đếm 0-9 trên LED 7 đoạn.
 - ❓ **Câu hỏi kiểm tra Thực hành 74HC595:** Trắc nghiệm hàm `shiftOut()`, thứ tự bit MSBFIRST/LSBFIRST, thao tác chốt `latchPin` và mảng mã byte hiển thị.
-- 📖 **Doc 1.6:** Giao tiếp Nối tiếp Bất đồng bộ UART & Lập trình Serial
-- ❓ **Câu hỏi kiểm tra Doc 1.6:** Trắc nghiệm cấu trúc khung truyền UART (Start, Data, Parity, Stop bits), tốc độ baud và bộ đệm phần cứng FIFO.
+- 📖 **Doc 1.6:** Định thời bằng `millis()` và xử lý tràn số
+- ❓ **Câu hỏi kiểm tra Doc 1.6:** Định thời không chặn và phép tính thời gian an toàn khi bộ đếm tràn.
+- 📖 [**Doc 1.7:** Hướng dẫn lắp ráp bo thí nghiệm](https://github.com/PTITCube/PTITCube-Docs/blob/main/Lab1_Doc1.7.md)
 - 💻 **Thực hành Component UART:**
   - `Lab1-07_Serial_Communication`: Truyền nhận dữ liệu qua cổng nối tiếp UART.
   - `Lab1-08_Serial_Control_LED`: Phân tích cú pháp lệnh Serial điều khiển bật/tắt thiết bị.
 - ❓ **Câu hỏi kiểm tra Thực hành UART:** Trắc nghiệm hàm `Serial.available()`, `Serial.read()`, cấu trúc `switch-case` giải mã lệnh và định dạng xuất chuỗi.
-- 📖 **Doc 1.7:** Mạng Không dây WiFi (STA / SoftAP) & Máy chủ Web HTTP Nhúng
-- ❓ **Câu hỏi kiểm tra Doc 1.7:** Trắc nghiệm chế độ trạm STA vs điểm truy cập SoftAP, cấp phát IP, giao thức HTTP và xử lý phương thức GET/POST.
-- 📖 **Doc 1.8:** Kỹ thuật Định thời Non-blocking với `millis()` & Chống Tràn số
-- ❓ **Câu hỏi kiểm tra Doc 1.8:** Trắc nghiệm tác hại của hàm chặn `delay()`, kiểu dữ liệu `unsigned long` và phép trừ chống lỗi tràn số sau 49.7 ngày.
 - 🎥 **Video 1.3:** Kết nối WiFi & Điều khiển Thiết bị qua Web Server Nhúng
 - 💻 **Thực hành Component WiFi & Web Server:**
   - `Lab1-09_WiFi_Connection`: Kết nối ESP32 vào mạng WiFi cục bộ và lấy địa chỉ IP.
@@ -73,6 +72,8 @@ Chào mừng bạn đến với khóa học lập trình và vận hành Vệ ti
 ## Lab 2: Phân hệ Năng lượng (EPS) & Quản lý Nguồn Quỹ đạo
 **🎯 Mục tiêu:** Nắm vững nguyên lý pin Li-Po, mạch sạc CC/CV TP4056, lập trình đọc điện áp và dung lượng pin với IC MAX17048 qua I2C, công tắc ngắt an toàn và lập trình điều khiển dòng ra vào mạch hạ áp cấp nguồn cảm biến để tiết kiệm năng lượng.
 
+> **Trước khi thực hành:** xem [Doc 2.3 - Hướng dẫn lắp ráp hệ thống nguồn](https://github.com/PTITCube/PTITCube-Docs/blob/main/Lab2_Doc2.3.md).
+
 - 🎥 **Video 2.1:** Tổng quan Phân hệ Nguồn (EPS) & Quản lý Năng lượng Vệ tinh
 - 📖 **Doc 2.1:** Pin Li-Po, Thuật toán Sạc CC/CV, Nguồn Xung & Giám sát Pin MAX17048 qua I2C
 - ❓ **Câu hỏi kiểm tra Doc 2.1:** Trắc nghiệm đặc tính phóng pin Li-Po, 2 pha sạc CC/CV của TP4056, hiệu suất Buck/Boost và các thanh ghi `VCELL`, `SOC` của MAX17048 qua I2C.
@@ -83,6 +84,7 @@ Chào mừng bạn đến với khóa học lập trình và vận hành Vệ ti
 - ❓ **Câu hỏi kiểm tra Thực hành Nguồn & MAX17048:** Trắc nghiệm ghép 2 byte thành số nguyên 16-bit, hệ số phân giải $78.125\mu\text{V}$, hàm `myEPS.getVoltage()` và ngưỡng cảnh báo pin yếu.
 - 📖 **Doc 2.2:** Cơ chế An toàn Phóng (RBF), Mạch Giám sát Brownout & Kỹ thuật Power Gating Cảm biến
 - ❓ **Câu hỏi kiểm tra Doc 2.2:** Trắc nghiệm công tắc hành trình chân ray, chốt RBF, mạch Reset Brownout (BOD) và kỹ thuật điều khiển dòng vào hạ áp để triệt tiêu dòng tĩnh của cảm biến.
+- 📖 [**Doc 2.3:** Hướng dẫn lắp ráp hệ thống nguồn](https://github.com/PTITCube/PTITCube-Docs/blob/main/Lab2_Doc2.3.md)
 - 💻 **Thực hành Component Tiết Kiệm Điện:** `Lab2-02_Power_Saving` - Tự động kích hoạt chế độ tiết kiệm năng lượng (Power Saving Mode) dựa trên điện áp/dung lượng pin và điều khiển mạch hạ áp qua thư viện `PTIT_EPS`.
 - ❓ **Câu hỏi kiểm tra Thực hành Tiết Kiệm Điện:** Trắc nghiệm điều khiển chân khống chế dòng vào hạ áp, quy tắc logic (0 bật / 1 ngắt), thời gian ổn định nguồn và hiệu quả giảm tiêu thụ điện.
 - 📝 **Tổng hợp Lab 2:** Nắm vững phương pháp quản lý, tối ưu hóa và bảo vệ nguồn điện cho vệ tinh.
@@ -91,6 +93,8 @@ Chào mừng bạn đến với khóa học lập trình và vận hành Vệ ti
 
 ## Lab 3: Xử lý Dữ liệu và Lệnh (C&DH) & Hệ thống Lưu trữ Hộp Đen
 **🎯 Mục tiêu:** Nắm vững nguyên lý và lập trình giao tiếp SPI với thẻ MicroSD, xây dựng bộ phân tích lệnh Shell CLI, lập trình đa nhiệm FreeRTOS với khóa Mutex và bộ định thời Watchdog Timer.
+
+> **Trước khi thực hành với microSD:** xem [Doc 3.5 - Hướng dẫn kết nối thẻ nhớ](https://github.com/PTITCube/PTITCube-Docs/blob/main/Lab3_Doc3.5.md).
 
 - 🎥 **Video 3.1:** Phân hệ C&DH & Hệ thống Lưu trữ Hộp Đen Dữ liệu Vệ tinh
 - 📖 **Doc 3.1:** Giao tiếp Bus SPI Tốc độ cao & Quản lý Hệ thống Tập tin FAT32 trên Thẻ MicroSD
@@ -112,6 +116,7 @@ Chào mừng bạn đến với khóa học lập trình và vận hành Vệ ti
 - 🎥 **Video 3.4:** Tự Động Phục Hồi Lỗi Treo Hệ Thống Bằng Watchdog Timer
 - 📖 **Doc 3.4:** Cơ chế Mạch Giám sát Phần cứng WDT & Lập trình Task Watchdog Timer (TWDT)
 - ❓ **Câu hỏi kiểm tra Doc 3.4:** Trắc nghiệm cơ chế đếm ngược WDT, phân biệt IWDT và TWDT, quy trình làm tươi Watchdog Timer (Feed/Reset WDT).
+- 📖 [**Doc 3.5:** Hướng dẫn kết nối thẻ microSD](https://github.com/PTITCube/PTITCube-Docs/blob/main/Lab3_Doc3.5.md)
 - 💻 **Thực hành Component Watchdog:** `Lab3-04_Watchdog_Timer` - Kích hoạt Task Watchdog Timer, nạp lại định kỳ và tự động phục hồi khi hệ thống bị treo.
 - 💻 **Thực hành Component Hướng sự kiện (Event-Driven):** `Lab3-05_Event_Driven_Queue` - Xây dựng kiến trúc hướng sự kiện xử lý ngắt và viễn lệnh qua FreeRTOS Queue.
 - ❓ **Câu hỏi kiểm tra Thực hành Watchdog & Event:** Trắc nghiệm cấu hình `esp_task_wdt_init()`, `esp_task_wdt_add()`, `esp_task_wdt_reset()` và truyền nhận hàng đợi `xQueueSend()` / `xQueueReceive()`.
@@ -121,6 +126,8 @@ Chào mừng bạn đến với khóa học lập trình và vận hành Vệ ti
 
 ## Lab 4: Phân hệ Cảm biến (Sensors) & Tải trọng Quang học
 **🎯 Mục tiêu:** Nắm vững nguyên lý và lập trình từng cảm biến cụ thể: cảm biến khí quyển BMP280, cảm biến quán tính IMU MPU6500, module định vị GNSS L76X, tải trọng Camera OV2640 và IC chuyển mạch 74HC4066.
+
+> **Trước khi thực hành với cảm biến và tải trọng:** xem [Doc 4.8 - Hướng dẫn kết nối](https://github.com/PTITCube/PTITCube-Docs/blob/main/Lab4_Doc4.8.md).
 
 - 🎥 **Video 4.1:** Tổng quan Phân hệ Cảm biến & Tải trọng Quang học trên Vệ tinh
 - 📖 **Doc 4.1:** Giao thức Bus I2C & Lập trình Cảm biến Khí quyển BMP280
@@ -162,6 +169,7 @@ Chào mừng bạn đến với khóa học lập trình và vận hành Vệ ti
 - ❓ **Câu hỏi kiểm tra Thực hành Multiplexer:** Trắc nghiệm điều khiển chân chọn kênh GPIO `HIGH`/`LOW`, quy trình flush bộ đệm và luân phiên giữa lấy tọa độ và chụp ảnh.
 - 📖 **Doc 4.7:** Kiến trúc Thu thập Mạng Đa Cảm biến Đồng bộ Trong Chu trình Khép kín
 - ❓ **Câu hỏi kiểm tra Doc 4.7:** Trắc nghiệm chu trình vòng lặp cảm biến tập trung, chiến lược đồng bộ dấu thời gian (Timestamping) và phân bổ chu kỳ lấy mẫu.
+- 📖 [**Doc 4.8:** Hướng dẫn kết nối cảm biến và tải trọng](https://github.com/PTITCube/PTITCube-Docs/blob/main/Lab4_Doc4.8.md)
 - 💻 **Thực hành Tích Hợp Đa Cảm Biến:** `Lab4-06_Read_All_Sensors` - Thu thập dữ liệu toàn bộ cảm biến (BMP280, MPU6500, QMC5883, GPS) và đóng gói gói tin Telemetry.
 - ❓ **Câu hỏi kiểm tra Thực hành Đa Cảm Biến:** Trắc nghiệm cấu trúc dữ liệu `struct TelemetryPacket`, gom dữ liệu khí áp, quán tính, tọa độ và tối ưu tài nguyên.
 - 📝 **Tổng hợp Lab 4:** Xây dựng thành công hệ sinh thái thu thập dữ liệu đa cảm biến và tải trọng quang học hoàn chỉnh.
@@ -171,11 +179,13 @@ Chào mừng bạn đến với khóa học lập trình và vận hành Vệ ti
 ## Lab 5: Phân hệ Truyền thông (COM) & Trạm Mặt Đất
 **🎯 Mục tiêu:** Nắm vững lý thuyết truyền sóng không gian, tính toán cân bằng tuyến Link Budget, lập trình module LoRa Ebyte E32, đóng gói khung bản tin viễn trắc với mã CRC-16 và xây dựng trạm mặt đất thu nhận tín hiệu.
 
+> **Trước khi thực hành với E32:** xem [Doc 5.4 - Hướng dẫn kết nối module LoRa](https://github.com/PTITCube/PTITCube-Docs/blob/main/Lab5_Doc5.4.md).
+
 - 🎥 **Video 5.1:** Tổng quan Phân hệ Truyền thông (COM) Băng tần UHF trên Vệ tinh
 - 📖 **Doc 5.1:** Lý thuyết Sóng Vô tuyến Không gian, Cân bằng Tuyến Link Budget & Dịch tần Doppler
 - ❓ **Câu hỏi kiểm tra Doc 5.1:** Trắc nghiệm công thức suy hao không gian tự do Friis, các thông số Link Budget (EIRP, độ nhạy thu) và độ lệch tần Doppler băng UHF 433MHz trên quỹ đạo LEO.
-- 📖 **Doc 5.2:** Công nghệ Trải phổ LoRa CSS & Lập trình Module Ebyte E32-433T20D
-- ❓ **Câu hỏi kiểm tra Doc 5.2:** Trắc nghiệm kỹ thuật trải phổ Chirp Spread Spectrum (CSS), các chân chế độ M0/M1, chân tín hiệu bận AUX và cấu hình công suất phát.
+- 📖 **Doc 5.2:** Đóng gói bản tin, CRC-16 và chuẩn CCSDS
+- ❓ **Câu hỏi kiểm tra Doc 5.2:** Cấu trúc khung dữ liệu, kiểm tra CRC-16 và kiểm soát truyền nhận.
 - 🎥 **Video 5.2:** Cấu hình Tham số Vô tuyến & Kỹ thuật Đóng gói Bản tin Viễn trắc
 - 💻 **Thực hành Component LoRa E32:** 
   - `Lab5-01a_Send_Telemetry_UART`: Cấu hình tham số LoRa E32 và phát luồng dữ liệu viễn trắc qua UART.
@@ -183,8 +193,9 @@ Chào mừng bạn đến với khóa học lập trình và vận hành Vệ ti
   - `Lab5-02a_Receive_Command_UART`: Thu nhận luồng dữ liệu không gian và kiểm tra chuỗi đồng bộ Sync Word.
   - `Lab5-02b_Receive_Command_Library`: Giải mã viễn lệnh Telecommand từ Trái Đất và điều khiển cơ cấu chấp hành.
 - ❓ **Câu hỏi kiểm tra Thực hành LoRa E32:** Trắc nghiệm kiểm tra chân `AUX == HIGH`, gửi dữ liệu qua `SerialLoRa.write()`, cấu trúc khung tin và xác thực Header/Sync Word.
-- 📖 **Doc 5.3:** Đóng gói Bản tin Telemetry, Kiểm lỗi CRC-16 & Kiến trúc Trạm Mặt Đất
-- ❓ **Câu hỏi kiểm tra Doc 5.3:** Trắc nghiệm đa thức sinh CRC-16-CCITT (`0x1021`), cơ chế Stop-and-Wait ARQ, máy thu vô tuyến định nghĩa bằng phần mềm (SDR) và phần tử quỹ đạo TLE.
+- 📖 **Doc 5.3:** LoRa E32 và trạm mặt đất
+- ❓ **Câu hỏi kiểm tra Doc 5.3:** Cấu hình E32, giao tiếp vô tuyến và các thành phần của trạm mặt đất.
+- 📖 [**Doc 5.4:** Hướng dẫn kết nối module LoRa](https://github.com/PTITCube/PTITCube-Docs/blob/main/Lab5_Doc5.4.md)
 - 🎥 **Video 5.3:** Xây dựng & Vận hành Trạm Mặt Đất Thu Phát Tín hiệu Thực tế
 - 💻 **Thực hành Trạm Mặt Đất:** `Lab5-03_Ground_Station_Demo` - Thiết lập luồng giao tiếp vô tuyến hai chiều hoàn chỉnh giữa vệ tinh và trạm mặt đất.
 - ❓ **Câu hỏi kiểm tra Thực hành Trạm Mặt Đất:** Trắc nghiệm xác thực mã CRC-16 bản tin Downlink, đóng gói Telecommand và giải mã phản hồi ACK từ vệ tinh.
@@ -195,6 +206,8 @@ Chào mừng bạn đến với khóa học lập trình và vận hành Vệ ti
 ## Lab 6: Phân hệ Cấu trúc Cơ khí (Structure) & Tích hợp Vật lý
 **🎯 Mục tiêu:** Hiểu rõ vai trò đa chiều của khung cơ khí, tiêu chuẩn vật liệu nhôm hàng không Al 6061-T6, xử lý bề mặt Anodize Type III / Alodine, ngăn xếp PC/104, bu lông thông hơi và trực tiếp lắp ráp hoàn thiện khung vệ tinh của bộ kit.
 
+> **Trước khi lắp ráp:** xem [Doc 6.4 - Hướng dẫn lắp ráp khung bộ kit](https://github.com/PTITCube/PTITCube-Docs/blob/main/Lab6_Doc6.4.md).
+
 - 🎥 **Video 6.1:** Tổng quan Phân hệ Cấu trúc Cơ khí (Structure) & Bảo vệ Vệ tinh Trong Không gian
 - 📖 **Doc 6.1:** Vai trò Khung Cơ khí & Tác động Đa chiều Lên Các Phân hệ trên CubeSat
 - ❓ **Câu hỏi kiểm tra Doc 6.1:** Trắc nghiệm tác động đa chiều của khung: tản nhiệt thụ động (EPS), lồng Faraday chắn nhiễu EMI (OBC), mặt đất phản xạ Ground Plane (COM) và hệ quy chiếu tọa độ (ADCS/Sensors).
@@ -202,6 +215,7 @@ Chào mừng bạn đến với khóa học lập trình và vận hành Vệ ti
 - ❓ **Câu hỏi kiểm tra Doc 6.2:** Trắc nghiệm so sánh Al 6061-T6 vs Al 7075-T6, lớp Anodize Type III cách điện chống hàn nguội, lớp Alodine tiếp mass vỏ và tiêu chuẩn thoát khí ASTM E595 (TML và CVCM).
 - 📖 **Doc 6.3:** Tiêu chuẩn Ngăn xếp Bo mạch PC/104, Bu lông Thông hơi & Cân đối Khối lượng (Mass Budget)
 - ❓ **Câu hỏi kiểm tra Doc 6.3:** Trắc nghiệm khoảng cách ngăn xếp PC/104, hiện tượng rò rỉ ảo do bẫy khí, bu lông thông hơi, keo khóa ren Loctite 222 và cân bằng trọng tâm CoM trong phạm vi $\pm 20\text{ mm}$.
+- 📖 [**Doc 6.4:** Hướng dẫn lắp ráp khung bộ kit](https://github.com/PTITCube/PTITCube-Docs/blob/main/Lab6_Doc6.4.md)
 - 🎥 **Video 6.2:** Hướng dẫn Quy trình Lắp ráp Khung Cơ khí CubeSat 1U của Bộ Kit
 - 💻 **Thực hành Khung Cơ Khí:** Lắp ráp khung cơ khí theo hướng dẫn và kiểm tra dung sai kết cấu thực tế.
 - ❓ **Câu hỏi kiểm tra Thực hành Khung Cơ Khí:** Trắc nghiệm thứ tự siết bu lông theo đường chéo, kiểm tra dung sai kích thước 1U ($100\times 100\times 113.5\text{ mm}$) và quy trình nghiệm thu vật lý.
